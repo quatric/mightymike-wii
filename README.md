@@ -56,3 +56,11 @@ Check out my ports of other Pangea classics:
 - [Otto Matic](https://github.com/jorio/OttoMatic)
 
 All ports are provided free of charge! If you’d like to support the development of Pangea game ports, feel free to visit https://jorio.itch.io and name your own price for any of the games there. Much appreciated! 😊
+
+
+---
+
+## Contact
+
+- Email: quatricsoftware@gmail.com
+- Discord: https://discord.gg/GDsUqK498S
