@@ -18,11 +18,15 @@ extern const u8 console_font_8x16[];
 static wiiupdate_popup sPopup;
 static bool sOpen;
 
+/* Crash reports go here, only if the user presses A after a crash */
+#define CRASH_DSN "https://ced880f6d2c8d00c457dd7ca03dd409c@o107347.ingest.us.sentry.io/4512624664903680"
+
 void WiiUpdate_Start(void)
 {
 	if (__system_argv && __system_argv->argvMagic == ARGV_MAGIC && __system_argv->argc > 0)
 		WIIUPDATE_SetAppPath(__system_argv->argv[0]);
 	WIIUPDATE_Start("quatric", "mightymike-wii", APP_VERSION);
+	WIIUPDATE_CrashInit("mightymike-wii", APP_VERSION, CRASH_DSN, NULL); /* the update popup asks first */
 }
 
 bool WiiUpdate_Input(u32 buttonsDown)
